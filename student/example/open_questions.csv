@@ -1,0 +1,5 @@
+# Fictional -- questions this invented record raises, to exercise the student layer.
+question_id,topic,why_it_matters,blocks_what,who_to_ask,status,resolved_by
+,repeat_limit,"CHEM 1035 shows two attempts (F in 2023FA, C in 2024SP). University policy counts an attempt as enrollment on the last day to add, so one attempt remains. Whether the withdrawn MATH 1225 also consumed an attempt is not derivable from the record alone.",planning any retake,university registrar,open,
+,calculus_route,"MATH 1225 was withdrawn in 2025FA and the calculus requirement is still outstanding. Which calculus course the BS Biological Sciences requirement accepts, and whether the withdrawal affects re-registration, is not settled by the record.",the outstanding calculus requirement,academic advisor,open,
+,transfer_equivalence,"ENGL 1105 was transferred from an outside institution. Whether it satisfies the same requirement as the Virginia Tech course of that number is a registrar determination, not a catalog fact.",first-year writing credit,university registrar,open,

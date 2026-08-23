@@ -1,0 +1,9 @@
+# Fictional.
+req_id,course_id,notes
+AUDIT-R002,MATH 1225,Satisfies with C- or better
+AUDIT-R002,MATH 1226,Satisfies with C- or better
+AUDIT-R101,ENGL 1105,Transfer credit 2023SU
+AUDIT-R101,ENGL 1106,Completed 2024SP grade B
+AUDIT-R102,CHEM 1035,Completed 2024SP grade C (second attempt)
+AUDIT-R102,CHEM 1036,Completed 2024FA grade B-
+AUDIT-R103,STAT 3604,Completed 2024FA grade B

@@ -1,0 +1,63 @@
+# Virginia Tech -- the configuration this pipeline was built and tested against.
+#
+# The parser keys on CourseLeaf markup (sc_courselist tables, detail-prereq spans,
+# courseblock divs), not on anything Virginia Tech specific, so most of what makes
+# this "a VT scraper" lives in this file rather than in the code.
+
+school:
+  name: Virginia Tech
+  short: VT
+  catalog_platform: CourseLeaf
+
+catalog:
+  base_url: https://catalog.vt.edu
+  # Where the per-subject course-description pages are indexed. Subjects are
+  # enumerated from this page, never hardcoded, so a new subject appears on re-run.
+  course_descriptions_index: /course-descriptions/
+  subject_page_pattern: '^/course-descriptions/[a-z0-9]+/$'
+  # The catalog edition is read from each page's own masthead; this is only the
+  # fallback used when a page states none.
+  edition_fallback: '2026-2027'
+
+# Colleges to walk. Each is <base>/undergraduate/<slug>/, and program pages sit at
+# <slug>/<department>/<program>/. 'minors' is flat: <slug>/<minor>/.
+colleges:
+  - slug: pamplin-college-business
+    name: Pamplin College of Business
+  - slug: college-science
+    name: College of Science
+  - slug: liberal-arts-human-sciences
+    name: College of Liberal Arts and Human Sciences
+  - slug: minors
+    name: University-wide (minor)
+    flat: true
+
+# Policy and advising pages that are not reachable from the college indexes.
+seed_pages:
+  - https://catalog.vt.edu/undergraduate/undergraduate-policies/
+  - https://catalog.vt.edu/undergraduate/general-information/
+  - https://www.registrar.vt.edu/dates-deadlines/academic-calendar.html
+  - https://www.registrar.vt.edu/dates-deadlines/Change_of_Major_Dates.html
+  - https://registrar.vt.edu/graduation-multi-brief/graduation-policies.html
+  - https://registrar.vt.edu/graduation-multi-brief/timeline.html
+  - https://registrar.vt.edu/graduation-multi-brief/checksheets.html
+  - https://www.registrar.vt.edu/
+  - https://econ.vt.edu/undergraduate.html
+  - https://pamplin.vt.edu/students/advising/change-major.html
+  - https://pamplin.vt.edu/ug/majors-minors.html
+
+# Pages the admission_gates extractor reads. The URLs are configuration; the
+# extraction itself keys on this particular page's wording ("minimum business GPA
+# of 3.0", "Application Course Requirements"), so it is Virginia Tech specific and
+# simply produces no rows at a school that omits this section.
+admission_gates:
+  gate_page: https://pamplin.vt.edu/students/advising/change-major.html
+  dates_page: https://www.registrar.vt.edu/dates-deadlines/Change_of_Major_Dates.html
+  college_name_prefix: Pamplin
+
+politeness:
+  delay_seconds: 1.0
+  # Some VT hosts publish AAAA records that were unroutable from the machine this
+  # was built on, which looked exactly like four dead hosts. Preferring IPv4 makes a
+  # broken v6 path degrade instead of masquerading as a dead source.
+  prefer_ipv4: true

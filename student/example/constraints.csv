@@ -1,0 +1,5 @@
+# Fictional.
+constraint_id,type,description,value,source_url,last_verified
+SC-01,credit_floor,"Degree minimum for the example student's program (BS Biological Sciences): 120 credit hours.",120,https://catalog.vt.edu/undergraduate/college-science/biological-sciences/biological-sciences-bs/,2026-08-21
+SC-02,repeat_limit,"CHEM 1035 has two attempts on record (F then C), leaving one under the three-attempt university limit.",1,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+SC-03,aid,"No financial-aid credit floor or work-hour limit was supplied with this example record.",UNVERIFIED,,

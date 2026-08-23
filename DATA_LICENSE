@@ -1,0 +1,41 @@
+# About the data
+
+The MIT license in `LICENSE` covers the **code**.
+
+## The derived tables (`catalog/*.csv`)
+
+Course numbers, credit values, prerequisite structure, requirement counts and
+program credit totals are **facts**. Facts are not copyrightable, and the
+particular selection and arrangement here is this project's own. Use these
+tables freely, for any purpose, with no conditions.
+
+Two asks, neither of them legal conditions:
+
+- Say which catalog edition you used. The tables are a snapshot; VT publishes a
+  new edition every year and the data goes stale on a known schedule.
+- Keep the `source_url` and `last_verified` columns with the data if you
+  redistribute it. They are what makes a claim checkable, and they cost nothing.
+
+## What is *not* here
+
+The catalog's prose — course descriptions, policy text, program narrative — is
+Virginia Tech's copyrighted material. This repository does not redistribute it:
+
+- `cache/raw/` (the fetched HTML) is gitignored and never published.
+- The `policies` table holds short paraphrases with links, not the source text.
+- `courses` carries no description column at all.
+
+Anyone can rebuild the cache from `cache/manifest.csv`, which lists every URL
+with its timestamp, HTTP status and content hash.
+
+## Unaffiliated
+
+This project is not affiliated with, endorsed by, or connected to Virginia Tech
+in any way. "Virginia Tech", "Hokie" and related marks belong to the university.
+
+## No warranty
+
+The data is provided as-is with no warranty of accuracy or fitness for any
+purpose. It is a parse of a website, not an official record. **Verify against
+the official catalog and your academic advisor before registering for anything
+or making a decision about your degree.**

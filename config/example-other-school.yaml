@@ -1,0 +1,33 @@
+# A second CourseLeaf school, as a worked example of pointing this pipeline
+# somewhere else.
+#
+# UNTESTED. Nothing in this repository has ever run against this configuration.
+# It is here to show the shape of a port -- which fields exist and what they mean --
+# not to claim the pipeline works at this school. Expect to adjust the slugs and
+# patterns after looking at the actual catalog, and expect the requirement parser to
+# need attention if the school's CourseLeaf templates differ from Virginia Tech's.
+#
+# Before running it, check the school's robots.txt and terms of use yourself.
+
+school:
+  name: Oregon State University
+  short: OSU
+  catalog_platform: CourseLeaf
+
+catalog:
+  base_url: https://catalog.oregonstate.edu
+  course_descriptions_index: /course-descriptions/
+  subject_page_pattern: '^/course-descriptions/[a-z0-9-]+/$'
+  edition_fallback: 'UNVERIFIED'
+
+colleges:
+  - slug: colleges-schools/college-liberal-arts
+    name: College of Liberal Arts
+  - slug: colleges-schools/college-science
+    name: College of Science
+
+seed_pages: []
+
+politeness:
+  delay_seconds: 1.0
+  prefer_ipv4: false

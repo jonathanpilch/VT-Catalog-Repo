@@ -1,0 +1,9 @@
+# Fictional. Stands in for a degree-audit export: what this invented student still owes.
+req_id,program_code,group,description,credits_required,courses_required,min_grade,source_tier,req_kind,catalog_year,source_url,last_verified,pathway_code,cos_restricted,auto_satisfiers
+AUDIT-R001,BIOLOGICAL-SCIENCES-BS,Degree total,Minimum 120 credit hours for the degree. 78 still needed after the 2026FA in-progress courses.,120,NA,NA,audit,degree_total,2023FA,AUDIT:2023FA,2026-08-21,,,
+AUDIT-R002,BIOLOGICAL-SCIENCES-BS,Mathematics,Calculus requirement outstanding after the 2025FA MATH 1225 withdrawal.,4,1,C-,audit,atomic,2023FA,AUDIT:2023FA,2026-08-21,,,
+AUDIT-R003,BIOLOGICAL-SCIENCES-BS,Pathways,"Pathways 5 Advanced (Quantitative and Computational Thinking, advanced): 3 hours / 1 course. Outstanding.",3,1,NA,audit,atomic,2023FA,AUDIT:2023FA,2026-08-21,PATH5A,no,
+AUDIT-R004,BIOLOGICAL-SCIENCES-BS,Biology core,Upper-level biology electives: 9 hours at the 3000/4000 level beyond BIOL 2004 and BIOL 2604.,9,3,NA,audit,atomic,2023FA,AUDIT:2023FA,2026-08-21,,,SUBJECT:BIOL;LEVEL:3000-4999;EXCLUDE:BIOL 2004+BIOL 2604
+AUDIT-R101,BIOLOGICAL-SCIENCES-BS,Satisfied,"First-year writing -- satisfied (ENGL 1105 by transfer, ENGL 1106 at Virginia Tech).",NA,NA,NA,audit,atomic,2023FA,AUDIT:2023FA,2026-08-21,,,
+AUDIT-R102,BIOLOGICAL-SCIENCES-BS,Satisfied,"General chemistry sequence -- satisfied (CHEM 1035 on the second attempt, CHEM 1036).",NA,NA,NA,audit,atomic,2023FA,AUDIT:2023FA,2026-08-21,,,
+AUDIT-R103,BIOLOGICAL-SCIENCES-BS,Satisfied,Statistics -- satisfied by STAT 3604.,NA,NA,NA,audit,atomic,2023FA,AUDIT:2023FA,2026-08-21,,,

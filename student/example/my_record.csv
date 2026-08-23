@@ -1,0 +1,26 @@
+# FICTIONAL RECORD -- invented for this repository. No real person's coursework,
+# grades or GPA appear here. It exists so the pipeline is runnable end to end by
+# anyone who clones the repo, and so the student-layer code paths are exercised:
+# a transfer credit, an in-progress term, a withdrawal, a failed-then-retaken
+# course, and BIOL 2004, whose prerequisite is a three-branch AND/OR expression.
+# The courses and their prerequisites are real Virginia Tech catalog entries; the
+# enrollment history attached to them is not.
+course_id,term,status,grade,credits_attempted,credits_earned,credit_source,counts_toward_gpa,notes
+ENGL 1105,2023SU,completed,TR,3.0,3.0,transfer,no,"Transferred from Example Community College; no GPA impact"
+BIOL 1105,2023FA,completed,A-,3.0,3.0,VT,yes,NA
+CHEM 1035,2023FA,failed,F,3.0,0.0,VT,yes,First attempt; counts toward GPA and toward the 3-attempt repeat limit
+MATH 1214,2023FA,completed,B,3.0,3.0,VT,yes,NA
+BIOL 1106,2024SP,completed,B+,3.0,3.0,VT,yes,NA
+CHEM 1035,2024SP,completed,C,3.0,3.0,VT,yes,Second attempt after the 2023FA failure
+ENGL 1106,2024SP,completed,B,3.0,3.0,VT,yes,NA
+PSYC 1004,2024SP,completed,A,3.0,3.0,VT,yes,NA
+CHEM 1036,2024FA,completed,B-,3.0,3.0,VT,yes,NA
+STAT 3604,2024FA,completed,B,3.0,3.0,VT,yes,NA
+BIOL 2004,2025SP,completed,B,3.0,3.0,VT,yes,"Prerequisite chain satisfied by BIOL 1105, BIOL 1106 and CHEM 1036"
+CHEM 2535,2025SP,completed,C+,3.0,3.0,VT,yes,NA
+PSYC 2034,2025SP,completed,A-,3.0,3.0,VT,yes,NA
+BIOL 2604,2025FA,completed,B+,3.0,3.0,VT,yes,NA
+CHEM 2536,2025FA,completed,C,3.0,3.0,VT,yes,NA
+MATH 1225,2025FA,withdrawn,W,0.0,0.0,VT,no,Withdrawn; the calculus requirement is still outstanding
+PSYC 3014,2026FA,in_progress,IP,3.0,0.0,VT,yes,NA
+BIOL 3014,2026FA,in_progress,IP,2.0,0.0,VT,yes,NA

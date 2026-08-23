@@ -1,0 +1,25 @@
+# --- never ship -------------------------------------------------------------
+# The real student record. student/example/ is committed; nothing else here is.
+student/*
+!student/example/
+!student/example/**
+# Built student outputs, including the example's
+student/example/out/
+
+# Virginia Tech's copyrighted catalog HTML: 38 MB, and not ours to redistribute.
+# cache/manifest.csv IS committed -- it is the reproducibility artifact and it is
+# this project's own data.
+cache/raw/
+cache/*.log
+
+# Workbooks are outputs of build.py, not sources.
+*.xlsx
+~$*.xlsx
+*.pptx
+~$*.pptx
+
+# --- local ------------------------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

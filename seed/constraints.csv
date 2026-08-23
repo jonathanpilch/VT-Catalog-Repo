@@ -1,0 +1,13 @@
+constraint_id,type,description,value,source_url,last_verified
+C-01,gpa_floor,University minimum cumulative GPA for good academic standing and continued enrollment.,2.00,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+C-02,gpa_floor,In-major GPA required at 96 attempted hours under university satisfactory-progress policy.,2.00,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+C-03,max_load,"Overload threshold: more than 19 hours in a fall or spring semester (18 in summer, 6 in winter) requires the academic dean's permission.",19,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+C-04,max_load,"Students on academic probation are capped at 15 credits in fall or spring, 12 in summer, 3 in winter.",15,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+C-05,repeat_limit,A course may be attempted at most three times; a fourth enrollment is dropped. An 'attempt' is enrollment on the last day to add.,3,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+C-06,withdrawal_limit,At most three courses in an undergraduate career may be dropped past the six-week deadline using the CW/W grade option.,3,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+C-07,credit_limit,At most 38 hours of AP / IB / Cambridge credit may count toward the degree.,38,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+C-08,credit_limit,"At most 6 credit hours from extension, radio, television or intensive courses may count toward the degree.",6,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+C-09,residency,At least 25 percent of the credit hours required for the degree must be taken at Virginia Tech.,25pct,https://catalog.vt.edu/undergraduate/undergraduate-policies/,2026-08-21
+C-10,deadline,Change-of-major application windows (all colleges): Fall 2026 opened Aug 3 2026 and closed Aug 16 2026; Spring 2027 opens Dec 7 2026 and closes Jan 6 2027; Summer 2027 opens Apr 23 2027 and closes May 19 2027. Decisions are notified about four days after each deadline.,2026-12-07/2027-01-06,https://www.registrar.vt.edu/dates-deadlines/Change_of_Major_Dates.html,2026-08-21
+C-11,eligibility,A primary major change may be requested only after completing at least 12 credit hours of graded Virginia Tech coursework in a fall or spring semester.,12,https://www.registrar.vt.edu/dates-deadlines/Change_of_Major_Dates.html,2026-08-21
+C-12,gpa_floor,"Pamplin internal-transfer minimum: 3.0 business GPA and 3.0 overall Virginia Tech GPA, with review competitive above those floors.",3.00,https://pamplin.vt.edu/students/advising/change-major.html,2026-08-21

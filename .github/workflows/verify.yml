@@ -1,0 +1,43 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # cache/raw/ is not in the repo, so the catalog tables cannot be rebuilt
+      # here. The committed tables are what gets checked -- which is the point:
+      # the integrity suite runs against exactly what a user would download.
+      - name: Build workbooks from the committed tables (catalog only)
+        run: |
+          python build.py --student none
+          python focus.py
+
+      - name: Verify (catalog only)
+        run: python verify.py
+
+      - name: Build workbooks with the fictional example record
+        run: |
+          python parse.py --student student/example || \
+            echo "no cache/raw/ in CI -- skipping the parse step"
+          python build.py --student student/example
+          python focus.py
+
+      - name: Verify (with the example record)
+        run: python verify.py --student student/example
+
+      - name: PII scan
+        run: python scripts/make_public.py --scan-only .
